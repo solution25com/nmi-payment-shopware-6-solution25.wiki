@@ -1,4 +1,4 @@
-### If you need assistance with installing, configuring, or troubleshooting the MaxMind Fraud Detection plugin, feel free to reach out to us.
+### If you need assistance with installing, configuring, or troubleshooting the NMI Payment plugin, feel free to reach out to us.
 
 ## Support & Contact
 
